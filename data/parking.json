@@ -1,0 +1,4579 @@
+[
+ {
+  "name": "시민생활체육관 뒤 공영주차장",
+  "aliases": [],
+  "lat": 35.221683,
+  "lon": 128.687421,
+  "spots": 345,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%, 경차 1회 2시간까지 면제",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5260",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "상남 제1노외 주차장",
+  "aliases": [],
+  "lat": 35.218809,
+  "lon": 128.681855,
+  "spots": 55,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%, 경차 1회 2시간까지 면제",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5260",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "상남 제2 노외 주차장",
+  "aliases": [],
+  "lat": 35.219351,
+  "lon": 128.680533,
+  "spots": 36,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%, 경차 1회 2시간까지 면제",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5260",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "롯데메디컬 앞 노외 주차장",
+  "aliases": [],
+  "lat": 35.223691,
+  "lon": 128.684057,
+  "spots": 97,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "삼원회관 노외 주차장",
+  "aliases": [],
+  "lat": 35.222878,
+  "lon": 128.685714,
+  "spots": 28,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%, 경차 1회 2시간까지 면제",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5260",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "용지호수 앞 노상 주차장",
+  "aliases": [
+   "용지호수 노상주차장"
+  ],
+  "lat": 35.23104,
+  "lon": 128.68071,
+  "spots": 77,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": null
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "밤 0~8시 무료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노상",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 노상은 1일권 제한이 원칙이라 1일 최대액을 비워 둠. 표준데이터 좌표가 다른 주차장과 같아 위치는 대략값."
+ },
+ {
+  "name": "용지호수 파리바게트 앞 노상 주차장",
+  "aliases": [],
+  "lat": 35.23104,
+  "lon": 128.68071,
+  "spots": 18,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": null
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "밤 0~8시 무료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노상",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 노상은 1일권 제한이 원칙이라 1일 최대액을 비워 둠. 표준데이터 좌표가 다른 주차장과 같아 위치는 대략값."
+ },
+ {
+  "name": "청금길 노상 주차장",
+  "aliases": [],
+  "lat": 35.235135,
+  "lon": 128.670086,
+  "spots": 28,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": null
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "밤 0~8시 무료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노상",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 노상은 1일권 제한이 원칙이라 1일 최대액을 비워 둠."
+ },
+ {
+  "name": "도계부부시장 공영주차장",
+  "aliases": [],
+  "lat": 35.257658,
+  "lon": 128.636832,
+  "spots": 26,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-3226",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "창동통합상가 공영주차장",
+  "aliases": [],
+  "lat": 35.205569,
+  "lon": 128.576347,
+  "spots": 121,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-3226",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "마산어시장 서부공영주차장",
+  "aliases": [
+   "어시장 서부공영주차장"
+  ],
+  "lat": 35.202492,
+  "lon": 128.574703,
+  "spots": 108,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-3226",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "마산어시장 공영주차장",
+  "aliases": [
+   "어시장 공영주차장",
+   "마산어시장 주차장"
+  ],
+  "lat": 35.203762,
+  "lon": 128.578956,
+  "spots": 222,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-3226",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "노산동 공영주차장",
+  "aliases": [],
+  "lat": 35.213377,
+  "lon": 128.574605,
+  "spots": 50,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-3226",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "부림 문화광장 공영주차장",
+  "aliases": [],
+  "lat": 35.205228,
+  "lon": 128.573552,
+  "spots": 69,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-2595",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "오동동 문화광장 공영주차장",
+  "aliases": [],
+  "lat": 35.206326,
+  "lon": 128.577135,
+  "spots": 74,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-2595",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "중성동2 공영주차장",
+  "aliases": [],
+  "lat": 35.209174,
+  "lon": 128.576078,
+  "spots": 15,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-220-4436",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "중성동1 공영주차장",
+  "aliases": [],
+  "lat": 35.210027,
+  "lon": 128.574293,
+  "spots": 31,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-220-4436",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "자산동 공영주차장",
+  "aliases": [],
+  "lat": 35.20528,
+  "lon": 128.5651,
+  "spots": 29,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-220-4436",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "오동동1 공영주차장",
+  "aliases": [],
+  "lat": 35.209059,
+  "lon": 128.578219,
+  "spots": 89,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-220-4436",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "오동동2 공영주차장",
+  "aliases": [],
+  "lat": 35.209372,
+  "lon": 128.578989,
+  "spots": 54,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-220-4436",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "회산교 공영주차장",
+  "aliases": [],
+  "lat": 35.216395,
+  "lon": 128.570569,
+  "spots": 18,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-220-4436",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "마산보건소 앞 노상주차장",
+  "aliases": [],
+  "lat": 35.182641,
+  "lon": 128.564367,
+  "spots": 26,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": null
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "밤 0~8시 무료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-220-4436",
+  "lot_type": "노상",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 노상은 1일권 제한이 원칙이라 1일 최대액을 비워 둠."
+ },
+ {
+  "name": "장군동 주차장",
+  "aliases": [],
+  "lat": 35.197088,
+  "lon": 128.566377,
+  "spots": 43,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": null
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "밤 0~8시 무료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-220-4436",
+  "lot_type": "노상",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 노상은 1일권 제한이 원칙이라 1일 최대액을 비워 둠."
+ },
+ {
+  "name": "해안로 주차장",
+  "aliases": [],
+  "lat": 35.201631,
+  "lon": 128.576451,
+  "spots": 81,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": null
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "밤 0~8시 무료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-220-4436",
+  "lot_type": "노상",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 노상은 1일권 제한이 원칙이라 1일 최대액을 비워 둠."
+ },
+ {
+  "name": "가음정시장 공영주차장",
+  "aliases": [
+   "가음정시장 주차장"
+  ],
+  "lat": 35.208284,
+  "lon": 128.697798,
+  "spots": 95,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-3226",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "반송시장 공영주차장",
+  "aliases": [
+   "반송시장 주차장"
+  ],
+  "lat": 35.23509,
+  "lon": 128.670449,
+  "spots": 54,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-3226",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "한서병원 앞공영주차장(위탁)",
+  "aliases": [],
+  "lat": 35.227523,
+  "lon": 128.679426,
+  "spots": 30,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 공단 목록은 노상, 표준데이터는 노외(24시간)로 적어 밤 무료로 표시하지 않음."
+ },
+ {
+  "name": "상남동 복합공영주차타워",
+  "aliases": [
+   "상남 공영주차타워",
+   "상남시장 주차타워"
+  ],
+  "lat": 35.222155,
+  "lon": 128.680888,
+  "spots": 418,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "051-794-4296",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "진해중앙시장 공영주차장",
+  "aliases": [
+   "진해 중앙시장 주차장"
+  ],
+  "lat": 35.150675,
+  "lon": 128.664191,
+  "spots": 153,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-3226",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "석동 복합공영주차타워",
+  "aliases": [
+   "석동 공영주차타워"
+  ],
+  "lat": 35.152747,
+  "lon": 128.705155,
+  "spots": 141,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "051-794-4296",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "명동 공영주차장",
+  "aliases": [],
+  "lat": 35.100103,
+  "lon": 128.717721,
+  "spots": 172,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "confirm",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-548-4436",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 시 요금표는 명동을 2급지(300/100원)로 두는데 표준데이터는 500/200원이라 서로 다름. 비싼 쪽을 넣음."
+ },
+ {
+  "name": "충무동 공영주차장",
+  "aliases": [],
+  "lat": 35.149678,
+  "lon": 128.666485,
+  "spots": 41,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-548-4436",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "용원동 복합공영주차타워",
+  "aliases": [
+   "용원 공영주차타워"
+  ],
+  "lat": 35.100259,
+  "lon": 128.814341,
+  "spots": 276,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "051-794-4296",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "중앙로 공영주차장",
+  "aliases": [
+   "여좌동 공영주차장"
+  ],
+  "lat": 35.152758,
+  "lon": 128.662349,
+  "spots": 25,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-548-4436",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "중원·화천 공영주차장",
+  "aliases": [],
+  "lat": 35.151652,
+  "lon": 128.663821,
+  "spots": 85,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": null
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "야간 무료 확인",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "confirm",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-548-4436",
+  "lot_type": "노상",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 노상은 1일권 제한이 원칙이라 1일 최대액을 비워 둠. 노상인데 표준데이터는 24시간 유료로 적혀 규칙(08~24시)과 다름."
+ },
+ {
+  "name": "회성종합시장 공영주차장",
+  "aliases": [],
+  "lat": 35.232753,
+  "lon": 128.56017,
+  "spots": 28,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 300,
+   "unit_min": 10,
+   "unit_won": 100,
+   "day_won": 3000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-3226",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "합성동상가 공영주차장",
+  "aliases": [],
+  "lat": 35.237287,
+  "lon": 128.584737,
+  "spots": 33,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 300,
+   "unit_min": 10,
+   "unit_won": 100,
+   "day_won": 3000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-3226",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "마산역번개시장 공영주차장",
+  "aliases": [],
+  "lat": 35.236577,
+  "lon": 128.578737,
+  "spots": 56,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 300,
+   "unit_min": 10,
+   "unit_won": 100,
+   "day_won": 3000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-3226",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "구암2동 공영유료주차장",
+  "aliases": [],
+  "lat": 35.245233,
+  "lon": 128.590312,
+  "spots": 25,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-230-4445",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "회원동 공영유료주차장",
+  "aliases": [],
+  "lat": 35.220488,
+  "lon": 128.571187,
+  "spots": 30,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-230-4445",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "석전동 공영유료주차장",
+  "aliases": [],
+  "lat": 35.230962,
+  "lon": 128.575559,
+  "spots": 24,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-230-4445",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "삼계공영유료주차장",
+  "aliases": [],
+  "lat": 35.233251,
+  "lon": 128.50354,
+  "spots": 97,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 300,
+   "unit_min": 10,
+   "unit_won": 100,
+   "day_won": 3000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%, 경차 1회 2시간까지 면제",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5260",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-230-4445",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "마산역 공영주차장",
+  "aliases": [
+   "마산역 노상주차장"
+  ],
+  "lat": 35.233686,
+  "lon": 128.578883,
+  "spots": 143,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": null
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "밤 0~8시 무료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-230-4445",
+  "lot_type": "노상",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 노상은 1일권 제한이 원칙이라 1일 최대액을 비워 둠."
+ },
+ {
+  "name": "마산수산시장 공영주차장",
+  "aliases": [],
+  "lat": 35.201817,
+  "lon": 128.57891,
+  "spots": 79,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-3226",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "산호동상점가 공영주차장",
+  "aliases": [],
+  "lat": 35.219583,
+  "lon": 128.583303,
+  "spots": 30,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-3226",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "산호시장 공영주차장",
+  "aliases": [],
+  "lat": 35.218562,
+  "lon": 128.582857,
+  "spots": 26,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-3226",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "수남상가 공영주차장",
+  "aliases": [],
+  "lat": 35.203288,
+  "lon": 128.574732,
+  "spots": 19,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-3226",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "소답시장 공영주차장",
+  "aliases": [
+   "소답시장 주차장"
+  ],
+  "lat": 35.265758,
+  "lon": 128.621469,
+  "spots": 22,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-3226",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "봉곡민속체험시장 공영주차장",
+  "aliases": [],
+  "lat": 35.245804,
+  "lon": 128.671682,
+  "spots": 16,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-3226",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "명서시장 제2공영주차장",
+  "aliases": [],
+  "lat": 35.247992,
+  "lon": 128.644336,
+  "spots": 38,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-3226",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "명서시장 공영주차장",
+  "aliases": [
+   "명서시장 주차장"
+  ],
+  "lat": 35.249761,
+  "lon": 128.646251,
+  "spots": 59,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-225-3226",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "도계초등학교 공영주차장",
+  "aliases": [],
+  "lat": 35.261199,
+  "lon": 128.639699,
+  "spots": 26,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "도계부부시장 공영주차장(도계동 350-4)",
+  "aliases": [],
+  "lat": 35.257962,
+  "lon": 128.636593,
+  "spots": 28,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-212-4434",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "창원공고 뒤 공영주차장",
+  "aliases": [],
+  "lat": 35.236307,
+  "lon": 128.643286,
+  "spots": 59,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-212-4434",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "팔룡동 복합공영주차타워",
+  "aliases": [
+   "팔룡 공영주차타워",
+   "팔용동 주차타워"
+  ],
+  "lat": 35.234647,
+  "lon": 128.642875,
+  "spots": 242,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.asiae.co.kr/en/article/2022122216143638794",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "051-794-4296",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "서상2지구 공영주차장",
+  "aliases": [],
+  "lat": 35.255399,
+  "lon": 128.607405,
+  "spots": 11,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-212-4434",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "창원중앙역 공영주차장(시)",
+  "aliases": [
+   "창원중앙역 시 공영주차장"
+  ],
+  "lat": 35.239565,
+  "lon": 128.703214,
+  "spots": 139,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%, 경차 1회 2시간까지 면제",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5260",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-212-4434",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "봉곡주차장",
+  "aliases": [],
+  "lat": 35.247295,
+  "lon": 128.670694,
+  "spots": 97,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%, 경차 1회 2시간까지 면제",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5260",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "도계시장 공영주차장",
+  "aliases": [],
+  "lat": 35.261814,
+  "lon": 128.639381,
+  "spots": 17,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "내서읍 중리 공영주차타워",
+  "aliases": [],
+  "lat": 35.247299,
+  "lon": 128.508067,
+  "spots": 113,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 300,
+   "unit_min": 10,
+   "unit_won": 100,
+   "day_won": 3000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%, 경차 1회 2시간까지 면제",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5260",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "산호천 공영주차장",
+  "aliases": [],
+  "lat": 35.228048,
+  "lon": 128.584778,
+  "spots": 105,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": null
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "밤 0~8시 무료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-230-4445",
+  "lot_type": "노상",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 노상은 1일권 제한이 원칙이라 1일 최대액을 비워 둠."
+ },
+ {
+  "name": "부림동 공영주차장",
+  "aliases": [],
+  "lat": 35.204119,
+  "lon": 128.570711,
+  "spots": 30,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-220-4436",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "합포동 공영주차장",
+  "aliases": [],
+  "lat": 35.208948,
+  "lon": 128.583171,
+  "spots": 59,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-220-4436",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "어린교 공영주차장",
+  "aliases": [],
+  "lat": 35.220366,
+  "lon": 128.587451,
+  "spots": 135,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-220-4436",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "토월사거리 공영유료주차장",
+  "aliases": [],
+  "lat": 35.217093,
+  "lon": 128.680803,
+  "spots": 36,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-272-4437",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "내동상가노외주차장(위탁)",
+  "aliases": [],
+  "lat": 35.218205,
+  "lon": 128.667777,
+  "spots": 18,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 공단 목록은 노상, 표준데이터는 노외(24시간)로 적어 밤 무료로 표시하지 않음."
+ },
+ {
+  "name": "중앙삼각지 공영주차장",
+  "aliases": [],
+  "lat": 35.228342,
+  "lon": 128.676708,
+  "spots": 26,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%, 경차 1회 2시간까지 면제",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5260",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "중앙 입체주차장",
+  "aliases": [],
+  "lat": 35.22884,
+  "lon": 128.676822,
+  "spots": 197,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%, 경차 1회 2시간까지 면제",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5260",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "명동 노외 주차장",
+  "aliases": [],
+  "lat": 35.229391,
+  "lon": 128.679607,
+  "spots": 21,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "시청 옆 공영주차장(고운치과 옆)",
+  "aliases": [],
+  "lat": 35.228421,
+  "lon": 128.680598,
+  "spots": 9,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-272-4437",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "경창상가앞 공영주차장",
+  "aliases": [],
+  "lat": 35.220679,
+  "lon": 128.678431,
+  "spots": 103,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%, 경차 1회 2시간까지 면제",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5260",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "사파복합 공영주차장",
+  "aliases": [],
+  "lat": 35.223937,
+  "lon": 128.702693,
+  "spots": 244,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%, 경차 1회 2시간까지 면제",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5260",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "용호기계식 공영주차장",
+  "aliases": [],
+  "lat": 35.229689,
+  "lon": 128.679802,
+  "spots": 73,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%, 경차 1회 2시간까지 면제",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5260",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "대방 황토방앞 공영주차장",
+  "aliases": [],
+  "lat": 35.207949,
+  "lon": 128.707001,
+  "spots": 181,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%, 경차 1회 2시간까지 면제",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5260",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "내동파출소 옆 노외 주차장",
+  "aliases": [],
+  "lat": 35.217816,
+  "lon": 128.669381,
+  "spots": 34,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%, 경차 1회 2시간까지 면제",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5260",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "경남교육청지구 노상 주차장",
+  "aliases": [],
+  "lat": 35.234222,
+  "lon": 128.687828,
+  "spots": 112,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": null
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "밤 0~8시 무료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노상",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 노상은 1일권 제한이 원칙이라 1일 최대액을 비워 둠."
+ },
+ {
+  "name": "경남신문사지구 노상 주차장",
+  "aliases": [],
+  "lat": 35.231451,
+  "lon": 128.687549,
+  "spots": 128,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": null
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "밤 0~8시 무료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노상",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 노상은 1일권 제한이 원칙이라 1일 최대액을 비워 둠."
+ },
+ {
+  "name": "창원보건소지구 노상 주차장",
+  "aliases": [],
+  "lat": 35.22664,
+  "lon": 128.683083,
+  "spots": 74,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": null
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "밤 0~8시 무료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노상",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 노상은 1일권 제한이 원칙이라 1일 최대액을 비워 둠."
+ },
+ {
+  "name": "시청뒷길 노상 주차장",
+  "aliases": [
+   "창원시청 뒷길 노상주차장"
+  ],
+  "lat": 35.227945,
+  "lon": 128.683332,
+  "spots": 35,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": null
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "밤 0~8시 무료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노상",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 노상은 1일권 제한이 원칙이라 1일 최대액을 비워 둠."
+ },
+ {
+  "name": "한성 노상 주차장",
+  "aliases": [],
+  "lat": 35.230303,
+  "lon": 128.681312,
+  "spots": 8,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": null
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "밤 0~8시 무료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노상",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 노상은 1일권 제한이 원칙이라 1일 최대액을 비워 둠. 표준데이터 좌표가 다른 주차장과 같아 이름의 건물 한성빌딩(용지로169번길 7) 자리로 옮김."
+ },
+ {
+  "name": "한마음 노상 공영주차장",
+  "aliases": [],
+  "lat": 35.229408,
+  "lon": 128.680206,
+  "spots": 37,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": null
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "밤 0~8시 무료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노상",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 노상은 1일권 제한이 원칙이라 1일 최대액을 비워 둠. 표준데이터 좌표가 다른 주차장과 같아 이름의 건물 한마음프라자(용지로153번길 12) 자리로 옮김."
+ },
+ {
+  "name": "정우상가 노상 주차장",
+  "aliases": [],
+  "lat": 35.228409,
+  "lon": 128.679482,
+  "spots": 38,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": null
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "밤 0~8시 무료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노상",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 노상은 1일권 제한이 원칙이라 1일 최대액을 비워 둠. 표준데이터 좌표가 다른 주차장과 같아 이름의 건물 정우상가(원이대로 587) 자리로 옮김."
+ },
+ {
+  "name": "성주사역 노상 주차장",
+  "aliases": [],
+  "lat": 35.188814,
+  "lon": 128.693253,
+  "spots": 39,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": null
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "밤 0~8시 무료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노상",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 노상은 1일권 제한이 원칙이라 1일 최대액을 비워 둠."
+ },
+ {
+  "name": "신한하나은행 노상 주차장",
+  "aliases": [],
+  "lat": 35.218496,
+  "lon": 128.67707,
+  "spots": 37,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": null
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "밤 0~8시 무료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노상",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 노상은 1일권 제한이 원칙이라 1일 최대액을 비워 둠."
+ },
+ {
+  "name": "팔용파출소옆 노외 주차장",
+  "aliases": [],
+  "lat": 35.236359,
+  "lon": 128.643152,
+  "spots": 34,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%, 경차 1회 2시간까지 면제",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5260",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "팔용주차장",
+  "aliases": [],
+  "lat": 35.259193,
+  "lon": 128.611467,
+  "spots": 76,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "명서상업지구 공영주차장",
+  "aliases": [],
+  "lat": 35.242021,
+  "lon": 128.649623,
+  "spots": 30,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 24시간 유료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%, 경차 1회 2시간까지 면제",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5260",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노외",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료."
+ },
+ {
+  "name": "경남은행 명곡지점 노상 주차장",
+  "aliases": [],
+  "lat": 35.243184,
+  "lon": 128.649619,
+  "spots": 30,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": null
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "밤 0~8시 무료",
+  "discount": "경차·장애인·유공자·65세 이상·다자녀·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web",
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1718605&gubun=ELIS&chrClsCd=010202",
+   "https://www.cwsisul.or.kr/_pbpark/_sub01/sub01_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024",
+   "https://www.data.go.kr/data/15012896/standard.do"
+  ],
+  "src_date": "2026-10-26",
+  "tel": "055-712-0137",
+  "lot_type": "노상",
+  "note": "만차·오진입 5분 이내 출차는 면제(관리 규칙 제10조). 토·일·공휴일도 유료. 노상은 1일권 제한이 원칙이라 1일 최대액을 비워 둠."
+ },
+ {
+  "name": "창원시청 부설주차장",
+  "aliases": [
+   "창원시청",
+   "창원특례시청"
+  ],
+  "lat": 35.22837,
+  "lon": 128.68126,
+  "spots": 117,
+  "kind": "부설",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 60,
+  "paid": [
+   {
+    "days": "mon-fri",
+    "from": "09:00",
+    "to": "18:00"
+   }
+  ],
+  "free_note": "주말·공휴일 무료",
+  "discount": "경차·장애인·저공해 50%, 국가보훈대상자 면제, 전기차 충전 2시간 면제",
+  "status": "official",
+  "src": [
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1973603&gubun=ELIS",
+   "https://www.law.go.kr/LSW/flDownload.do?flSeq=160850533",
+   "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=BA10A0004577"
+  ],
+  "src_date": "2024-09-30",
+  "tel": "055-225-2896",
+  "free_mode": "within",
+  "note": "현행 조례 시행일 2024-09-30(2026-12-27 확인). 평일 18시~다음날 09시도 무료."
+ },
+ {
+  "name": "경상남도청 민원인 전용주차장",
+  "aliases": [
+   "경남도청",
+   "경상남도청"
+  ],
+  "lat": 35.237839,
+  "lon": 128.691955,
+  "spots": null,
+  "kind": "부설",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 60,
+  "paid": [
+   {
+    "days": "mon-fri",
+    "from": "09:00",
+    "to": "18:00"
+   }
+  ],
+  "free_note": "주말·공휴일 무료",
+  "discount": "경차·친환경차 50%, 민원 부서 확인 차량 면제, 외곽·임시주차장은 무료",
+  "status": "official",
+  "src": [
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=1960653&gubun=ELIS",
+   "https://www.gyeongnam.go.kr/index.gyeong?menuCd=DOM_000000137001005000"
+  ],
+  "src_date": "2024-08-01",
+  "tel": "055-120",
+  "free_mode": "deduct",
+  "note": "좌표는 도청 대표점. 조례 제5조: 24시간 운영, 유료는 평일 09~18시."
+ },
+ {
+  "name": "의창구청 부설주차장",
+  "aliases": [
+   "의창구청"
+  ],
+  "lat": 35.25561,
+  "lon": 128.63488,
+  "spots": 49,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "paid": [],
+  "free_note": "평일 9~18시 무료",
+  "status": "official",
+  "src": [
+   "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=EE24I4958287"
+  ],
+  "src_date": "조회 2026-12-27",
+  "tel": "055-212-4045",
+  "free": true,
+  "open": [
+   {
+    "days": "mon-fri",
+    "from": "09:00",
+    "to": "18:00"
+   }
+  ],
+  "note": "공유누리 등록: 지하 1층, 이용요금 무료, 평일 09~18시. 토·일·공휴일 개방은 관리자 문의."
+ },
+ {
+  "name": "성산구청 주차장",
+  "aliases": [
+   "성산구청"
+  ],
+  "lat": 35.198537,
+  "lon": 128.702553,
+  "spots": null,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/gu/11098/11606/11637.web"
+  ],
+  "src_date": "조회 2026-12-27",
+  "tel": "055-272-4434",
+  "note": "구청 공식 페이지에 주차 요금·시간 안내가 없음."
+ },
+ {
+  "name": "마산합포구청 주차장",
+  "aliases": [
+   "마산합포구청"
+  ],
+  "lat": 35.1971,
+  "lon": 128.567794,
+  "spots": null,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/gu/11099/11805/11844.web"
+  ],
+  "src_date": "조회 2026-12-27",
+  "tel": "055-220-4434",
+  "note": "구청 공식 페이지에 주차 요금·시간 안내가 없음."
+ },
+ {
+  "name": "마산회원구청 주차장",
+  "aliases": [
+   "마산회원구청"
+  ],
+  "lat": 35.220867,
+  "lon": 128.579702,
+  "spots": null,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/gu/11100/12099/12135.web"
+  ],
+  "src_date": "조회 2026-12-27",
+  "tel": "055-230-4445",
+  "note": "구청 공식 페이지에 주차 요금·시간 안내가 없음."
+ },
+ {
+  "name": "진해구청 주차장",
+  "aliases": [
+   "진해구청"
+  ],
+  "lat": 35.133199,
+  "lon": 128.710289,
+  "spots": null,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [
+   "https://www.changwon.go.kr/cwportal/gu/11101/12352/12397.web"
+  ],
+  "src_date": "조회 2026-12-27",
+  "tel": "055-548-4436",
+  "note": "구청 공식 페이지에 주차 요금·시간 안내가 없음."
+ },
+ {
+  "name": "경상남도교육청 주차장",
+  "aliases": [
+   "경남교육청"
+  ],
+  "lat": 35.234542,
+  "lon": 128.687974,
+  "spots": 277,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [
+   "https://www.gne.go.kr/www/office/direction/parking.jsp"
+  ],
+  "src_date": "조회 2026-12-27",
+  "note": "공식 페이지에 이용 시간 월~금 09~18시와 면수(제1청사 277, 제2청사 97)만 있고 요금 언급이 없음."
+ },
+ {
+  "name": "창원지방법원 주차장",
+  "aliases": [
+   "창원지법",
+   "창원법원"
+  ],
+  "lat": 35.224189,
+  "lon": 128.701062,
+  "spots": 200,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [
+   "https://changwon.scourt.go.kr/info/location/new/LocationIframeAction.work"
+  ],
+  "src_date": "조회 2026-12-27",
+  "note": "법원 안내: 약 200대로 부족. 동문 옆과 창원축구센터에 무료주차장이 있다고 안내. 법원 안 주차장 요금은 언급 없음."
+ },
+ {
+  "name": "내서읍 행정복지센터 주차장",
+  "aliases": [
+   "내서읍사무소"
+  ],
+  "lat": 35.24678,
+  "lon": 128.50765,
+  "spots": null,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "paid": [],
+  "free_note": "무료 개방",
+  "status": "official",
+  "src": [
+   "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=BA10A0004475"
+  ],
+  "src_date": "조회 2026-12-27",
+  "tel": "055-230-5038",
+  "free": true,
+  "note": "공유누리 등록: 평일 낮 1시간 이상 장기주차 금지, 평일 18시~다음날 08시와 토·휴일 종일 개방."
+ },
+ {
+  "name": "경남개발공사 개방주차장",
+  "aliases": [
+   "경남개발공사"
+  ],
+  "lat": 35.23521,
+  "lon": 128.68717,
+  "spots": 54,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "paid": [],
+  "free_note": "밤·주말 무료 개방",
+  "status": "official",
+  "src": [
+   "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=FL26R4444222"
+  ],
+  "src_date": "조회 2026-12-27",
+  "tel": "055-269-0424",
+  "free": true,
+  "open": [
+   {
+    "days": "mon-fri",
+    "from": "18:00",
+    "to": "07:00"
+   },
+   {
+    "days": "sat",
+    "from": "00:00",
+    "to": "24:00"
+   },
+   {
+    "days": "sun",
+    "from": "00:00",
+    "to": "24:00"
+   },
+   {
+    "days": "hol",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "note": "개방 시간 밖(평일 07~18시)은 일반 이용 불가."
+ },
+ {
+  "name": "한국도로공사 창원지사 개방주차장",
+  "aliases": [],
+  "lat": 35.2845,
+  "lon": 128.7006,
+  "spots": 45,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "paid": [],
+  "free_note": "밤·주말 무료 개방",
+  "status": "official",
+  "src": [
+   "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=GJ20N2406046"
+  ],
+  "src_date": "조회 2026-12-27",
+  "tel": "055-711-6411",
+  "free": true,
+  "open": [
+   {
+    "days": "mon-fri",
+    "from": "20:00",
+    "to": "07:00"
+   },
+   {
+    "days": "sat",
+    "from": "00:00",
+    "to": "24:00"
+   },
+   {
+    "days": "sun",
+    "from": "00:00",
+    "to": "24:00"
+   },
+   {
+    "days": "hol",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "note": "개방 시간 밖(평일 07~20시)은 일반 이용 불가."
+ },
+ {
+  "name": "마산역 주차장(코레일)",
+  "aliases": [
+   "마산역"
+  ],
+  "lat": 35.236255,
+  "lon": 128.576897,
+  "spots": 42,
+  "kind": "민영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 8000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 유료",
+  "discount": "철도 이용 30%, 경차·유공자·장애인·친환경·다자녀 50%",
+  "status": "official",
+  "src": [
+   "https://knpark.com/parkInfo/parkInfoDetail.do?pluNo=140050"
+  ],
+  "src_date": "조회 2026-12-27",
+  "tel": "02-6952-8100",
+  "note": "좌표는 입구(한국교통안전공단 주차정보 2026-12-28)."
+ },
+ {
+  "name": "창원역 주차장(코레일)",
+  "aliases": [
+   "창원역"
+  ],
+  "lat": 35.25704,
+  "lon": 128.606499,
+  "spots": 54,
+  "kind": "민영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 800,
+   "unit_min": 10,
+   "unit_won": 300,
+   "day_won": 8000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 유료",
+  "discount": "철도 이용 30%, 경차·유공자·장애인·친환경·다자녀 50%",
+  "status": "official",
+  "src": [
+   "https://knpark.com/parkInfo/parkInfoDetail.do?pluNo=140047"
+  ],
+  "src_date": "조회 2026-12-27",
+  "tel": "02-6952-8100",
+  "note": "좌표는 입구(한국교통안전공단 주차정보 2026-12-28)."
+ },
+ {
+  "name": "창원역 노상주차장(코레일)",
+  "aliases": [],
+  "lat": 35.25704,
+  "lon": 128.606499,
+  "spots": 26,
+  "kind": "민영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 800,
+   "unit_min": 10,
+   "unit_won": 300,
+   "day_won": 8000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 유료",
+  "discount": "철도 이용 30%, 경차·유공자·장애인·친환경·다자녀 50%",
+  "status": "official",
+  "src": [
+   "https://knpark.com/parkInfo/parkInfoDetail.do?pluNo=140144"
+  ],
+  "src_date": "조회 2026-12-27",
+  "tel": "02-6952-8100",
+  "note": "좌표는 입구(한국교통안전공단 주차정보 2026-12-28)."
+ },
+ {
+  "name": "창원중앙역 주차장(코레일)",
+  "aliases": [
+   "창원중앙역",
+   "창원중앙역 KTX"
+  ],
+  "lat": 35.243218,
+  "lon": 128.701094,
+  "spots": 259,
+  "kind": "민영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 8000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 유료",
+  "discount": "철도 이용 30%, 경차·유공자·장애인·친환경·다자녀 50%",
+  "status": "official",
+  "src": [
+   "https://knpark.com/parkInfo/parkInfoDetail.do?pluNo=140178"
+  ],
+  "src_date": "조회 2026-12-27",
+  "tel": "02-6952-8100",
+  "note": "좌표는 입구(한국교통안전공단 주차정보 2026-12-28). 1일 최대는 옆 시 공영주차장(6,000원)이 더 쌈."
+ },
+ {
+  "name": "진해역 공영주차장",
+  "aliases": [
+   "진해역"
+  ],
+  "lat": 35.153465,
+  "lon": 128.660152,
+  "spots": 42,
+  "kind": "공영",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [
+   "https://www.changwon.go.kr/tour/index.do?menuCode=001_003000000000&tourProgramNo=183",
+   "https://www.changwon.go.kr/tour/index.do?menuCode=001_003000000000&tourProgramNo=136",
+   "https://www.changwon.go.kr/cwportal/depart/11064/13604/13607.web"
+  ],
+  "src_date": "2025-09-12",
+  "note": "창원관광 2025-09-12 글에 \"42대, 요금무료\"가 있으나 시 유료주차장 표의 충무동 공영(41면)과 같은 곳일 수 있어 무료로 표시하지 않음. 좌표는 역 대표점."
+ },
+ {
+  "name": "창원종합버스터미널 주차장",
+  "aliases": [
+   "창원터미널",
+   "창원버스터미널",
+   "창원종합버스터미널"
+  ],
+  "lat": 35.237033,
+  "lon": 128.640281,
+  "spots": 507,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 0,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "365일 유료",
+  "discount": "창원 출발 시외·고속버스 승차권 있으면 입차~다음날 24시 무료(공항버스 제외)",
+  "status": "official",
+  "src": [
+   "https://www.cwsisul.or.kr/_chbustu/_sub02/sub02_02.html",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5114",
+   "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub04_05&wr_id=5024"
+  ],
+  "src_date": "2026-02-27",
+  "tel": "055-712-0132"
+ },
+ {
+  "name": "마산시외버스터미널 주차장",
+  "aliases": [
+   "마산터미널",
+   "합성동 터미널"
+  ],
+  "lat": 35.239028,
+  "lon": 128.583666,
+  "spots": null,
+  "kind": "민영",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [
+   "http://www.masantr.com/"
+  ],
+  "src_date": "조회 2026-12-27",
+  "tel": "055-292-8464",
+  "note": "공식 사이트에 \"터미널 유료주차장\" 전화번호만 있고 요금표가 없음."
+ },
+ {
+  "name": "마산고속버스터미널 주차장",
+  "aliases": [
+   "마산고속터미널"
+  ],
+  "lat": 35.223012,
+  "lon": 128.587942,
+  "spots": null,
+  "kind": "민영",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [],
+  "src_date": "조회 2026-12-27",
+  "note": "공식 요금 자료를 찾지 못함."
+ },
+ {
+  "name": "창원컨벤션센터(CECO) 주차장",
+  "aliases": [
+   "CECO",
+   "세코",
+   "창원컨벤션센터"
+  ],
+  "lat": 35.238692,
+  "lon": 128.656311,
+  "spots": 915,
+  "kind": "부설",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 6000
+  },
+  "free_first_min": 15,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "00:00",
+    "to": "24:00"
+   }
+  ],
+  "free_note": "설·추석 당일만 무료",
+  "discount": "경차 70%, 장애인·경로·저공해 등 50%, 국가유공자 면제",
+  "status": "official",
+  "src": [
+   "https://www.ceco.co.kr/bbx/content.php?co_id=03_02_02"
+  ],
+  "src_date": "2026-08-01",
+  "tel": "055-212-1037",
+  "free_mode": "within",
+  "note": "2026-08-01부터 명절 당일을 빼고 휴일도 유료.",
+  "free_days": [
+   "설날",
+   "추석"
+  ]
+ },
+ {
+  "name": "마산야구센터(창원NC파크) 부설주차장",
+  "aliases": [
+   "NC파크",
+   "창원NC파크",
+   "엔씨파크",
+   "마산야구장",
+   "마산종합운동장"
+  ],
+  "lat": 35.22281,
+  "lon": 128.581995,
+  "spots": 1685,
+  "kind": "부설",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 5000
+  },
+  "free_first_min": 10,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "19:00"
+   }
+  ],
+  "free_note": "19시~8시 무료",
+  "status": "official",
+  "src": [
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=2103811&gubun=ELIS",
+   "https://www.law.go.kr/LSW/flDownload.do?flSeq=167482857",
+   "https://www.cwsisul.or.kr/_msbaseball/_sub01/sub01_08.html"
+  ],
+  "src_date": "2025-12-31",
+  "tel": "055-712-0528",
+  "free_mode": "deduct",
+  "free_first_by": {
+   "mon-fri": 60,
+   "sat": 10,
+   "sun": 10,
+   "hol": 10
+  },
+  "note": "주말·공휴일도 08~19시 유료. 프로야구 등 행사 날은 운영이 바뀌거나 주차가 거부될 수 있음."
+ },
+ {
+  "name": "양덕동 공영주차장(삼호로 82)",
+  "aliases": [],
+  "spots": null,
+  "kind": "공영",
+  "fee": {
+   "first_min": 30,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 5000
+  },
+  "free_first_min": 10,
+  "paid": [
+   {
+    "days": "daily",
+    "from": "08:00",
+    "to": "19:00"
+   }
+  ],
+  "free_note": "19시~8시 무료",
+  "status": "official",
+  "src": [
+   "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=2103811&gubun=ELIS"
+  ],
+  "src_date": "2025-12-31",
+  "tel": "055-712-0528",
+  "free_mode": "deduct",
+  "free_first_by": {
+   "mon-fri": 60,
+   "sat": 10,
+   "sun": 10,
+   "hol": 10
+  },
+  "note": "마산야구센터와 같은 조례 적용. 좌표 자료 없음."
+ },
+ {
+  "name": "창원스포츠파크 주차장",
+  "aliases": [
+   "창원종합운동장",
+   "창원실내체육관",
+   "창원스포츠파크"
+  ],
+  "lat": 35.233986,
+  "lon": 128.664689,
+  "spots": 2640,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "media",
+  "src": [
+   "https://www.sidae.com/article/2026100114365124504",
+   "https://www.cwsisul.or.kr/_chsports/_sub01/sub01_09.html"
+  ],
+  "src_date": "2026-10-01",
+  "tel": "055-712-0577",
+  "note": "언론(2026-10-01)은 무료 공영주차장으로 보도. 공단 이용수칙에는 요금 언급이 없음."
+ },
+ {
+  "name": "진해해양공원 주차장",
+  "aliases": [
+   "진해해양공원",
+   "창원솔라타워"
+  ],
+  "lat": 35.090918,
+  "lon": 128.71991,
+  "spots": null,
+  "kind": "부설",
+  "fee": {
+   "first_min": 30,
+   "first_won": 300,
+   "unit_min": 10,
+   "unit_won": 100,
+   "day_won": 3000
+  },
+  "free_first_min": 0,
+  "discount": "경차·장애인·유공자·저공해 50%",
+  "status": "official",
+  "src": [
+   "https://www.cwsisul.or.kr/_jhmapark/_sub01/sub01_03.html"
+  ],
+  "src_date": "조회 2026-12-27",
+  "tel": "055-712-0418",
+  "note": "유료 시간대가 페이지에 없어 비워 둠."
+ },
+ {
+  "name": "성산아트홀 주차장",
+  "aliases": [
+   "성산아트홀"
+  ],
+  "lat": 35.230036,
+  "lon": 128.683668,
+  "spots": 489,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [
+   "https://www.cwcf.or.kr/facility/facility_sungsan.asp",
+   "https://www.cwcf.or.kr/art_info/art_info_view.asp?p_idx=7993"
+  ],
+  "src_date": "2025-05-28",
+  "tel": "055-719-7800",
+  "note": "유료지만 공식 요금표를 못 찾음. 2025년 5월 전시 공지에는 전시 관람객 평일 4시간, 주말·공휴일 무료라고 적힘(그 전시 기준)."
+ },
+ {
+  "name": "3·15아트홀 주차장",
+  "aliases": [
+   "315아트센터",
+   "3·15아트센터",
+   "315아트홀"
+  ],
+  "lat": 35.22435,
+  "lon": 128.579334,
+  "spots": null,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [
+   "https://www.cwcf.or.kr/facility/facility_sungsan.asp"
+  ],
+  "src_date": "조회 2026-12-27",
+  "tel": "055-719-7800",
+  "note": "공식 페이지에 요금 안내 없음. 공연 때 진입 통제가 있을 수 있음."
+ },
+ {
+  "name": "진해아트홀(구 진해문화센터) 주차장",
+  "aliases": [
+   "진해문화센터"
+  ],
+  "lat": 35.169724,
+  "lon": 128.658819,
+  "spots": null,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [
+   "https://www.changwon.go.kr/tour/index.do?menuCode=001_003000000000&tourProgramNo=190"
+  ],
+  "src_date": "2025-02-25",
+  "tel": "055-719-7800",
+  "note": "공식 페이지에 주차 안내 없음."
+ },
+ {
+  "name": "창원국제사격장 주차장",
+  "aliases": [
+   "창원국제사격장"
+  ],
+  "lat": 35.251568,
+  "lon": 128.686079,
+  "spots": null,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "paid": [],
+  "free_note": "무료",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/tour/index.do?menuCode=001_003000000000&tourProgramNo=138"
+  ],
+  "src_date": "2026-03-24",
+  "tel": "055-712-0725",
+  "free": true
+ },
+ {
+  "name": "창원시립문신미술관 주차장",
+  "aliases": [
+   "문신미술관"
+  ],
+  "lat": 35.206302,
+  "lon": 128.568975,
+  "spots": null,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "paid": [],
+  "free_note": "무료",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/tour/index.do?menuCode=001_003000000000&tourProgramNo=187"
+  ],
+  "src_date": "2025-09-25",
+  "tel": "055-225-7181",
+  "free": true
+ },
+ {
+  "name": "용지호수공원 주차장",
+  "aliases": [
+   "용지호수",
+   "용지호수공원"
+  ],
+  "lat": 35.23208,
+  "lon": 128.681023,
+  "spots": null,
+  "kind": "공영",
+  "fee": null,
+  "free_first_min": 0,
+  "paid": [],
+  "free_note": "공원 주차장 무료",
+  "status": "official",
+  "src": [
+   "https://www.changwon.go.kr/tour/index.do?menuCode=001_003000000000&tourProgramNo=112",
+   "https://www.ktriptips.com/kor/tourspot/2656383"
+  ],
+  "src_date": "2025-04-09",
+  "tel": "055-272-4501",
+  "free": true,
+  "note": "공원 안 주차장만 무료. 바로 앞 노상주차장은 08~24시 유료. 좌표는 공원 대표점."
+ },
+ {
+  "name": "3·15해양누리공원 주차장",
+  "aliases": [
+   "해양누리공원"
+  ],
+  "lat": 35.18657,
+  "lon": 128.564023,
+  "spots": null,
+  "kind": "공영",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "media",
+  "src": [
+   "https://www.ktriptips.com/kor/tourspot/2864150",
+   "https://www.changwon.go.kr/tour/index.do?menuCode=001_003000000000&tourProgramNo=115"
+  ],
+  "src_date": "2026-12-18",
+  "tel": "055-225-6921",
+  "note": "관광공사 자료를 옮긴 사이트에 주차요금 무료. 창원시 페이지는 주차장이 있다고만 적음."
+ },
+ {
+  "name": "돝섬 이용객 주차장",
+  "aliases": [
+   "돝섬",
+   "돝섬 선착장",
+   "돝섬유원지"
+  ],
+  "spots": null,
+  "kind": "공영",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "media",
+  "src": [
+   "https://www.ktriptips.com/kor/tourspot/2650452"
+  ],
+  "src_date": "2026-12-09",
+  "tel": "055-245-4451",
+  "note": "관광공사 자료를 옮긴 사이트에 주차요금 무료. 섬이 아니라 선착장 쪽인데 정확한 위치를 확인하지 못해 좌표를 비움."
+ },
+ {
+  "name": "용지문화공원 주차장",
+  "aliases": [
+   "용지문화공원"
+  ],
+  "lat": 35.230445,
+  "lon": 128.687256,
+  "spots": null,
+  "kind": "공영",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [
+   "https://www.ktriptips.com/kor/tourspot/2863958"
+  ],
+  "src_date": "2026-12-18",
+  "note": "주차 가능만 확인, 요금 자료 없음."
+ },
+ {
+  "name": "진해루 주차장",
+  "aliases": [
+   "진해루",
+   "진해루해변공원"
+  ],
+  "lat": 35.147248,
+  "lon": 128.68555,
+  "spots": null,
+  "kind": "공영",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [
+   "https://www.ktriptips.com/kor/tourspot/2784682"
+  ],
+  "src_date": "2026-11-19",
+  "note": "주차 가능만 확인, 요금 자료 없음. 시 유료주차장 표에는 없음."
+ },
+ {
+  "name": "경화역공원 주차장",
+  "aliases": [
+   "경화역"
+  ],
+  "lat": 35.159325,
+  "lon": 128.686748,
+  "spots": null,
+  "kind": "공영",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [
+   "https://www.ktriptips.com/kor/tourspot/716272"
+  ],
+  "src_date": "2026-11-18",
+  "note": "주차 가능만 확인. 군항제 기간에는 교통 통제가 있음."
+ },
+ {
+  "name": "여좌천 주변 주차장",
+  "aliases": [
+   "여좌천",
+   "여좌천로망스다리"
+  ],
+  "lat": 35.154381,
+  "lon": 128.659277,
+  "spots": null,
+  "kind": "공영",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [
+   "https://www.ktriptips.com/kor/tourspot/128792"
+  ],
+  "src_date": "2026-12-18",
+  "note": "주차 가능만 확인. 가까운 중앙로 공영주차장(여좌동 761-44)은 유료. 군항제 기간에는 교통 통제가 있음."
+ },
+ {
+  "name": "마산해양신도시 주차장",
+  "aliases": [
+   "해양신도시"
+  ],
+  "spots": null,
+  "kind": "공영",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [],
+  "src_date": "조회 2026-12-27",
+  "note": "공식 자료를 찾지 못함."
+ },
+ {
+  "name": "국립창원대학교 주차장",
+  "aliases": [
+   "창원대",
+   "창원대학교"
+  ],
+  "lat": 35.243811,
+  "lon": 128.693544,
+  "spots": null,
+  "kind": "부설",
+  "fee": {
+   "first_min": 60,
+   "first_won": 1000,
+   "unit_min": 10,
+   "unit_won": 300,
+   "day_won": 20000
+  },
+  "free_first_min": 30,
+  "discount": "경차·저공해·장애인·유공자 50%(본인 차)",
+  "status": "official",
+  "src": [
+   "https://www.changwon.ac.kr/lifelong/cm/cntnts/cntntsView.do?mi=4743&cntntsId=1325",
+   "https://www.changwon.ac.kr/korean/na/ntt/selectNttInfo.do?nttSn=1373371&mi=4447"
+  ],
+  "src_date": "2026-07-01",
+  "tel": "055-213-4601",
+  "free_mode": "within",
+  "note": "1일 최고액은 2025-08 공지 10,000원, 2026-07 반영 안내 20,000원. 최신 값을 넣음. 카드만 가능."
+ },
+ {
+  "name": "경남대학교 주차장",
+  "aliases": [
+   "경남대"
+  ],
+  "lat": 35.180997,
+  "lon": 128.554517,
+  "spots": null,
+  "kind": "부설",
+  "fee": {
+   "first_min": 15,
+   "first_won": 500,
+   "unit_min": 15,
+   "unit_won": 500,
+   "day_won": 15000
+  },
+  "free_first_min": 30,
+  "discount": "경차·장애인 50%(중복 불가)",
+  "status": "official_old",
+  "src": [
+   "https://www.kyungnam.ac.kr/ko/4444/subview.do"
+  ],
+  "src_date": "2021-07-05",
+  "tel": "055-249-2891",
+  "free_mode": "deduct",
+  "tiers": [
+   {
+    "after_min": 120,
+    "unit_min": 15,
+    "unit_won": 800
+   }
+  ],
+  "note": "2시간까지 15분당 500원, 그 뒤 15분당 800원. 페이지 최종수정 2021-07-05."
+ },
+ {
+  "name": "창원경상국립대학교병원 주차장",
+  "aliases": [
+   "창원경상대병원",
+   "경상국립대병원"
+  ],
+  "lat": 35.199303,
+  "lon": 128.706942,
+  "spots": null,
+  "kind": "부설",
+  "fee": {
+   "first_min": 30,
+   "first_won": 900,
+   "unit_min": 10,
+   "unit_won": 300,
+   "day_won": 15000
+  },
+  "free_first_min": 30,
+  "discount": "입·퇴원 당일 무료, 입원환자 보호자 50%(1일 최대 7,500원)",
+  "status": "official",
+  "src": [
+   "https://www.gnuch.co.kr/gnuh/contents/contentsView.do?rbsIdx=104"
+  ],
+  "src_date": "조회 2026-12-27",
+  "tel": "055-214-1970",
+  "free_mode": "within",
+  "note": "30분 초과 시 기본 900원, 10분당 300원 추가."
+ },
+ {
+  "name": "삼성창원병원 주차장",
+  "aliases": [
+   "성균관대 삼성창원병원"
+  ],
+  "lat": 35.242538,
+  "lon": 128.592428,
+  "spots": null,
+  "kind": "부설",
+  "fee": {
+   "first_min": 10,
+   "first_won": 500,
+   "unit_min": 10,
+   "unit_won": 500,
+   "day_won": null
+  },
+  "free_first_min": 10,
+  "discount": "외래 4시간·검진 6시간 무료",
+  "status": "official",
+  "src": [
+   "https://smc.skku.edu/smc/contents/view.do?mId=89"
+  ],
+  "src_date": "2025-08-01",
+  "tel": "055-233-8088",
+  "free_mode": "deduct",
+  "note": "1일 최대 요금이 없음. 전기차 할인 없음."
+ },
+ {
+  "name": "근로복지공단 창원병원 주차장",
+  "aliases": [
+   "창원병원",
+   "창원산재병원"
+  ],
+  "lat": 35.218523,
+  "lon": 128.671124,
+  "spots": 287,
+  "kind": "부설",
+  "fee": {
+   "first_min": 30,
+   "first_won": 600,
+   "unit_min": 10,
+   "unit_won": 200,
+   "day_won": 7000
+  },
+  "free_first_min": 20,
+  "discount": "외래 당일 4시간 무료, 장애인·경차·친환경·유공자 50%",
+  "status": "official",
+  "src": [
+   "https://www.comwel.or.kr/changwon/intr/loca/park.jsp"
+  ],
+  "src_date": "조회 2026-12-27",
+  "tel": "055-280-0992",
+  "free_mode": "within"
+ },
+ {
+  "name": "창원파티마병원 주차장",
+  "aliases": [
+   "파티마병원"
+  ],
+  "lat": 35.237139,
+  "lon": 128.645623,
+  "spots": null,
+  "kind": "부설",
+  "fee": {
+   "first_min": 30,
+   "first_won": 600,
+   "unit_min": 15,
+   "unit_won": 300,
+   "day_won": 7000
+  },
+  "free_first_min": 10,
+  "discount": "진료·검사·검진 끝날 때까지 무료, 입·퇴원 당일 무료",
+  "status": "official",
+  "src": [
+   "https://www.fatimahosp.co.kr/"
+  ],
+  "src_date": "조회 2026-12-27",
+  "tel": "055-270-1996",
+  "free_mode": "within"
+ },
+ {
+  "name": "창원한마음병원 주차장",
+  "aliases": [
+   "한마음병원",
+   "한양대 창원한마음병원"
+  ],
+  "lat": 35.238083,
+  "lon": 128.699043,
+  "spots": null,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [],
+  "src_date": "조회 2026-12-27",
+  "note": "공식 사이트에 접속되지 않아 확인하지 못함."
+ },
+ {
+  "name": "신세계백화점 마산점 주차장",
+  "aliases": [
+   "신세계 마산",
+   "신세계백화점 마산"
+  ],
+  "lat": 35.219907,
+  "lon": 128.586262,
+  "spots": null,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "paid": [],
+  "free_note": "전 고객 무료",
+  "status": "official",
+  "src": [
+   "https://www.shinsegae.com/store/main.do?storeCd=SC00005"
+  ],
+  "src_date": "조회 2026-12-27",
+  "free": true,
+  "note": "공식 페이지: 전 고객 무료주차 가능. 매장 이용객 기준."
+ },
+ {
+  "name": "이마트 창원점 주차장",
+  "aliases": [
+   "이마트 창원"
+  ],
+  "lat": 35.226336,
+  "lon": 128.680058,
+  "spots": 815,
+  "kind": "부설",
+  "fee": {
+   "first_min": 10,
+   "first_won": 1000,
+   "unit_min": 10,
+   "unit_won": 1000,
+   "day_won": 20000
+  },
+  "free_first_min": 30,
+  "discount": "1만원 이상 2시간, 3만원 3시간, 5만원 4시간, 10만원 5시간 무료",
+  "status": "official_old",
+  "src": [
+   "https://store.emart.com/branch/view.do?id=1040&culture=f"
+  ],
+  "src_date": "조회 2026-12-27(2018-08 시행 안내)",
+  "free_mode": "within",
+  "note": "주차장 운영 10~23시. 카드만 가능. 공식 페이지에 2018-08 시행으로 적힌 요금.",
+  "hours": [
+   {
+    "days": "daily",
+    "from": "10:00",
+    "to": "23:00"
+   }
+  ]
+ },
+ {
+  "name": "이마트 마산점 주차장",
+  "aliases": [
+   "이마트 마산"
+  ],
+  "lat": 35.197903,
+  "lon": 128.569715,
+  "spots": 736,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "discount": "1만원 이상 2시간, 3만원 3시간, 5만원 4시간, 10만원 5시간 무료",
+  "status": "confirm",
+  "src": [
+   "https://store.emart.com/branch/view.do?id=1101&culture=f"
+  ],
+  "src_date": "조회 2026-12-27",
+  "note": "유료주차이며 카드만 가능. 시간당 요금은 공식 페이지에 없음."
+ },
+ {
+  "name": "롯데백화점 창원점 주차장",
+  "aliases": [
+   "롯데백화점 창원"
+  ],
+  "lat": 35.224857,
+  "lon": 128.681985,
+  "spots": null,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [],
+  "src_date": "조회 2026-12-27",
+  "note": "공식 사이트가 자동 조회를 막아 확인하지 못함."
+ },
+ {
+  "name": "롯데마트 창원중앙점 주차장",
+  "aliases": [
+   "롯데마트 창원"
+  ],
+  "lat": 35.225519,
+  "lon": 128.680466,
+  "spots": null,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [],
+  "src_date": "조회 2026-12-27",
+  "note": "공식 요금 자료를 찾지 못함."
+ },
+ {
+  "name": "롯데마트 양덕점 주차장",
+  "aliases": [
+   "롯데마트 마산"
+  ],
+  "lat": 35.223846,
+  "lon": 128.584988,
+  "spots": null,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [],
+  "src_date": "조회 2026-12-27",
+  "note": "공식 요금 자료를 찾지 못함."
+ },
+ {
+  "name": "롯데마트 진해점 주차장",
+  "aliases": [
+   "롯데마트 진해"
+  ],
+  "lat": 35.158462,
+  "lon": 128.698571,
+  "spots": null,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [],
+  "src_date": "조회 2026-12-27",
+  "note": "공식 요금 자료를 찾지 못함."
+ },
+ {
+  "name": "홈플러스 창원점 주차장",
+  "aliases": [
+   "홈플러스 창원"
+  ],
+  "lat": 35.233968,
+  "lon": 128.643519,
+  "spots": null,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [],
+  "src_date": "조회 2026-12-27",
+  "note": "2026년 영업 중단·재개장 보도가 있어 영업 여부부터 확인 필요."
+ },
+ {
+  "name": "홈플러스 마산점 주차장",
+  "aliases": [
+   "홈플러스 마산"
+  ],
+  "lat": 35.222624,
+  "lon": 128.585676,
+  "spots": null,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [],
+  "src_date": "조회 2026-12-27",
+  "note": "2026년 영업 중단·재개장 보도가 있어 영업 여부부터 확인 필요."
+ },
+ {
+  "name": "홈플러스 진해점 주차장",
+  "aliases": [
+   "홈플러스 진해"
+  ],
+  "lat": 35.153226,
+  "lon": 128.691174,
+  "spots": null,
+  "kind": "부설",
+  "fee": null,
+  "free_first_min": 0,
+  "status": "confirm",
+  "src": [],
+  "src_date": "조회 2026-12-27",
+  "note": "2026년 영업 중단·재개장 보도가 있어 영업 여부부터 확인 필요."
+ }
+]
